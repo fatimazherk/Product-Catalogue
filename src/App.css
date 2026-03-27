@@ -1,0 +1,41 @@
+body {
+  font-family: Arial;
+  background: url(https://wallpaperaccess.com/full/5620130.jpg);
+}
+
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+.filters {
+  margin-bottom: 20px;
+}
+
+.filters input {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
